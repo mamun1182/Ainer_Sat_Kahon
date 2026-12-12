@@ -1,0 +1,16 @@
+{
+  "name": "ainer-satkahon",
+  "version": "1.0.0",
+  "description": "আইনের সাতকাহন - বাংলা আইন ও ড্রাফট বই",
+  "scripts": {
+    "build": "echo 'Static web files ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^6.2.0"
+  }
+}
