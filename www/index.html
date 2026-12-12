@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>আইনের সাতকাহন</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <button id="backBtn" class="icon-btn hidden" aria-label="পেছনে যান">⬅</button>
+      <div class="brand">
+        <span class="brand-badge">⚖️</span>
+        <div>
+          <h1 id="headerTitle">আইনের সাতকাহন</h1>
+          <p id="headerSub">বাংলাদেশের পূর্ণাঙ্গ আইন ও ড্রাফট সংকলন</p>
+        </div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="bookmarkFilterBtn" class="icon-btn" title="সংরক্ষিত">🔖</button>
+      <button id="fontMinusBtn" class="icon-btn" title="ফন্ট ছোট">অ-</button>
+      <button id="fontPlusBtn" class="icon-btn" title="ফন্ট বড়">অ+</button>
+      <button id="themeToggleBtn" class="icon-btn" title="থিম পরিবর্তন">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="ধারা, শিরোনাম বা ড্রাফট খুঁজুন (যেমন: ৩০২, জামিন, তালাক)..." />
+    </div>
+
+    <section id="homeView" class="view">
+      <div id="booksGrid" class="books-grid"></div>
+    </section>
+
+    <section id="tocView" class="view hidden">
+      <div id="tocList" class="toc-list"></div>
+    </section>
+
+    <section id="readerView" class="view hidden">
+      <article id="readerContent" class="reader-card"></article>
+    </section>
+
+    <section id="listResultView" class="view hidden">
+      <h2 id="listResultTitle" class="section-title"></h2>
+      <div id="listResultContainer" class="toc-list"></div>
+    </section>
+  </main>
+
+  <script>window.LAW_BOOKS = [];</script>
+  <script src="data/01_penal_code.js"></script>
+  <script src="data/02_crpc.js"></script>
+  <script src="data/03_cpc.js"></script>
+  <script src="data/04_evidence_act.js"></script>
+  <script src="data/05_narcotics_act.js"></script>
+  <script src="data/06_land_crime_act.js"></script>
+  <script src="data/07_probation_ordinance.js"></script>
+  <script src="data/08_migrants_act.js"></script>
+  <script src="data/09_cross_examination.js"></script>
+  <script src="data/10_legal_drafts.js"></script>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
