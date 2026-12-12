@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B2E"/>
+      <stop offset="100%" stop-color="#041C16"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7D774"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7611"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bgGrad)"/>
+  <rect x="64" y="64" width="896" height="896" rx="140" fill="none" stroke="url(#goldGrad)" stroke-width="14" stroke-opacity="0.5"/>
+  <circle cx="512" cy="512" r="360" fill="none" stroke="url(#goldGrad)" stroke-width="6" stroke-dasharray="16 12" stroke-opacity="0.4"/>
+  <rect x="498" y="210" width="28" height="440" rx="10" fill="url(#goldGrad)"/>
+  <circle cx="512" cy="205" r="28" fill="url(#goldGrad)"/>
+  <path d="M270 295 Q512 245 754 295" fill="none" stroke="url(#goldGrad)" stroke-width="22" stroke-linecap="round"/>
+  <line x1="285" y1="298" x2="225" y2="470" stroke="url(#goldGrad)" stroke-width="9"/>
+  <line x1="285" y1="298" x2="345" y2="470" stroke="url(#goldGrad)" stroke-width="9"/>
+  <path d="M210 470 Q285 535 360 470 Z" fill="url(#goldGrad)"/>
+  <line x1="739" y1="298" x2="679" y2="470" stroke="url(#goldGrad)" stroke-width="9"/>
+  <line x1="739" y1="298" x2="799" y2="470" stroke="url(#goldGrad)" stroke-width="9"/>
+  <path d="M664 470 Q739 535 814 470 Z" fill="url(#goldGrad)"/>
+  <path d="M512 630 C410 570 280 585 215 620 L215 790 C285 755 415 745 512 805 C609 745 739 755 809 790 L809 620 C744 585 614 570 512 630 Z" fill="url(#goldGrad)"/>
+  <line x1="512" y1="630" x2="512" y2="805" stroke="#041C16" stroke-width="10"/>
+  <g fill="#F7D774">
+    <circle cx="362" cy="145" r="10"/>
+    <circle cx="412" cy="135" r="10"/>
+    <circle cx="462" cy="128" r="10"/>
+    <circle cx="512" cy="125" r="14"/>
+    <circle cx="562" cy="128" r="10"/>
+    <circle cx="612" cy="135" r="10"/>
+    <circle cx="662" cy="145" r="10"/>
+  </g>
+</svg>
